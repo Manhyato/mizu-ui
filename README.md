@@ -28,7 +28,15 @@ Storybook доступен на http://localhost:6006. На панели инс�
 | Modal | Размер, открытие и закрытие по Escape |
 | Navigation | Горизонтальное и вертикальное меню, мобильная версия |
 
-## Сборка и установка
+## Установка из npm
+
+В проекте с React и React DOM 19 установите [mizu-draw-ui](https://www.npmjs.com/package/mizu-draw-ui).
+
+```sh
+npm install mizu-draw-ui@1.0.0
+```
+
+## Сборка из исходников
 
 ```sh
 npm run build
