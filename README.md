@@ -4,6 +4,16 @@
 
 [Storybook](https://manhyato.github.io/mizu-ui/) · [Лендинг](https://manhyato.github.io/mizu-web/) · [Исходники лендинга](https://github.com/Manhyato/mizu-web)
 
+## Навигация по Storybook
+
+- [Introduction](https://manhyato.github.io/mizu-ui/?path=/story/introduction--introduction) — установка и первый пример на React.
+- [Foundations](https://manhyato.github.io/mizu-ui/?path=/story/foundations--colors) — сравнение тем, шрифты, отступы, скругления и тени.
+- [Components](https://manhyato.github.io/mizu-ui/?path=/docs/mizu-button--docs) — документация свойств и состояния десяти компонентов.
+- [Drawing Toolbar](https://manhyato.github.io/mizu-ui/?path=/story/examples--drawing-toolbar) — выбор инструмента, оттенка и размера с предпросмотром.
+- [Export Form](https://manhyato.github.io/mizu-ui/?path=/story/examples--export-form) — проверка имени файла и скачивание образца в PNG.
+
+На вкладке Accessibility отдельного примера можно запустить автоматическую проверку. Для ручной проверки пройдите элементы клавишей Tab, измените выбор стрелками и закройте диалог клавишей Escape.
+
 ## Локальная разработка
 
 Node.js 22.12+ или 24, npm. Команды выполняются из корня репозитория.

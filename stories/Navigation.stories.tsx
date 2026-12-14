@@ -3,7 +3,17 @@ import { Navigation } from "../src";
 
 const meta: Meta<typeof Navigation> = {
   component: Navigation,
-  title: "MIZU/Navigation",
+  title: "Components/Navigation",
+  id: "mizu-navigation",
+  argTypes: {
+    links: {
+      description: "Ссылки с подписями label и уникальными адресами href.",
+    },
+    vertical: {
+      description:
+        "Располагает ссылки в столбец. Горизонтальная версия сворачивается в меню при ширине до 800 px.",
+    },
+  },
   parameters: {
     docs: {
       description: {
@@ -22,4 +32,11 @@ const meta: Meta<typeof Navigation> = {
 export default meta;
 type Story = StoryObj<typeof Navigation>;
 export const Default: Story = {};
+export const SingleLink: Story = {
+  args: {
+    links: [
+      { label: "Открыть Mizu", href: "https://manhyato.github.io/mizu-web/" },
+    ],
+  },
+};
 export const Vertical: Story = { args: { vertical: true } };

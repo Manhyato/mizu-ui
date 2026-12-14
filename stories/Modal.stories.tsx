@@ -3,7 +3,24 @@ import { Modal, Button } from "../src";
 import { useArgs } from "storybook/preview-api";
 const meta: Meta<typeof Modal> = {
   component: Modal,
-  title: "MIZU/Modal",
+  title: "Components/Modal",
+  id: "mizu-modal",
+  argTypes: {
+    title: { description: "Видимый заголовок и доступное имя диалога." },
+    open: {
+      description: "Открывает диалог при true. При закрытии установите false.",
+    },
+    onClose: {
+      description: "Вызывается при нажатии Escape или кнопки закрытия.",
+    },
+    size: {
+      description:
+        "Максимальная ширина диалога составляет 400 px для sm и 600 px для md.",
+    },
+    children: {
+      description: "Содержимое окна, например форма или поясняющий текст.",
+    },
+  },
   parameters: {
     docs: {
       description: { component: "Нативный диалог с закрытием по Escape." },
@@ -28,4 +45,10 @@ const meta: Meta<typeof Modal> = {
 export default meta;
 type Story = StoryObj<typeof Modal>;
 export const Default: Story = {};
+export const Confirmation: Story = {
+  args: {
+    title: "Очистить холст?",
+    children: "Отменить очистку можно стрелкой под холстом.",
+  },
+};
 export const Wide: Story = { args: { size: "md" } };
